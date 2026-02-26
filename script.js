@@ -1,17 +1,20 @@
 // selecciona todas las cajas
-const cajas = document.queryselectorAll(
-    ".logo, .icon, .search, .btn, mini, .card, .thumb, .content, .foot-card"
-);
+document.addEventListener("DOMContentLoaded", function () {
 
-cajas.forEach(caja => {
+    const botones = document.querySelectorAll(
+        ".cuadro, .botonGris1, .botonGris2, .botonMorado"
+    );
 
-    caja.addEventListener("click", () => {
+    botones.forEach(boton => {
 
-        // reinicia animación
-        caja.classList.remove("rebote");
-        void caja.offsetwidth;
+        boton.addEventListener("click", () => {
 
-        // agrega rebote
-        caja.classList.add(" rebote");
+            boton.classList.remove("rebote");
+            void boton.offsetWidth;
+
+            boton.classList.add("rebote");
+
+        });
     });
+
 });
